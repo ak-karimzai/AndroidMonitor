@@ -6,6 +6,12 @@ and which apps hold access that lets them watch other apps. Every app gets an ex
 
 Runs on Android 10+ (API 29), no root needed. Everything is analysed on the phone; there is no server.
 
+## Download
+
+**[AppSentinel-1.0.0.apk](apk/AppSentinel-1.0.0.apk)** (2.6 MB, Android 10+). Download it on the phone, allow
+"Install unknown apps" for your browser or file manager when asked, and open it. It is a test build signed
+with a debug key, not a Play Store release.
+
 ## What you see
 
 | Screen | Contents |
@@ -32,7 +38,7 @@ the official sources that do exist:
 3. **Which servers each app contacts** — optional **local VPN that only carries DNS**. Its sole route is a
    fake DNS server address (`10.111.222.53`); all other traffic goes straight to the network as usual.
    Each lookup is attributed to the app with `ConnectivityManager.getConnectionOwnerUid`, tagged as
-   foreground/background/screen-off, checked against a built-in list of ~100 ad/analytics domains, then
+   foreground/background/screen-off, checked against a built-in list of 93 ad/analytics domains, then
    forwarded to your network's own DNS server (fallback 1.1.1.1 / 8.8.8.8). It can also answer tracker or
    per-app background lookups with NXDOMAIN to block them.
 4. **Files** — the storage watcher listens to **MediaStore**, which tells which package created each file
