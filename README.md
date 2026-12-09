@@ -8,9 +8,10 @@ Runs on Android 10+ (API 29), no root needed. Everything is analysed on the phon
 
 ## Download
 
-**[AppSentinel-1.0.0.apk](apk/AppSentinel-1.0.0.apk)** (2.6 MB, Android 10+). Download it on the phone, allow
-"Install unknown apps" for your browser or file manager when asked, and open it. It is a test build signed
-with a debug key, not a Play Store release.
+Get the APK from the **[latest release](https://github.com/ak-karimzai/AndroidMonitor/releases/latest)**
+(direct link: [AppSentinel-1.0.0.apk](https://github.com/ak-karimzai/AndroidMonitor/releases/download/v1.0.0/AppSentinel-1.0.0.apk),
+2.6 MB, Android 10+). Download it on the phone, allow "Install unknown apps" for your browser or file manager
+when asked, and open it. It is a test build signed with a debug key, not a Play Store release.
 
 ## What you see
 
